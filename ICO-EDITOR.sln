@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ICO_EDITOR", "ICO_EDITOR.csproj", "{F20243CF-4BB3-BA94-C480-AA3EB8288499}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F20243CF-4BB3-BA94-C480-AA3EB8288499}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F20243CF-4BB3-BA94-C480-AA3EB8288499}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F20243CF-4BB3-BA94-C480-AA3EB8288499}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F20243CF-4BB3-BA94-C480-AA3EB8288499}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5E1CC975-9A93-483F-A523-15D5780E8979}
+	EndGlobalSection
+EndGlobal
